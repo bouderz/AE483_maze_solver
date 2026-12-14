@@ -6,7 +6,7 @@ Data and code were submitted as an attachment to this report and are available u
 
 | File | Description |
 | --- | --- |
-| `controller_ae483.c` | Contains the implementation of the custom controller and observer, the acquisition of Multi-ranger measurements, and the additional logging variables utilized during flight testing. |
+| `controller_ae483.c` | Contains the implentation of the custom controller and observer, the Multi-rangeer measurements, and the logging of variables utilized. |
 
 ## Client Code
 
@@ -31,14 +31,13 @@ The three successful obstacle-course flights were conducted with the custom cont
 
 | File | Description |
 | --- | --- |
-| `plottingRanger.ipynb` | Utilized to load, resample, and plot the directional range measurements obtained during sensor verification. |
-| `transformation.ipynb` | Utilized to determine the average measured distances, calculate the differences between the measured and nominal distances, and investigate the application of measurement corrections. |
-| `plots.ipynb` | Utilized to analyze the recorded flight data, calculate the performance measures presented in this report, and generate the corresponding figures. |
+| `transformation.ipynb` | Used to determine the average measured distances and calculate the differences between the measured and nominal distances. |
+| `plots.ipynb` | Utilized to analyze the recorded flight data, calculate the performance and generates plots. |
 | `01-analysis.ipynb` | Contains the model derivation and linearization utilized during the attempted development of the custom observer. |
 | `02-design.ipynb` | Contains the observability analysis, observer-gain selection, and offline testing utilized during the attempted development of the custom observer. |
 | `03-test.ipynb` | Contains the flight-test procedures utilized to evaluate controller and observer performance. |
 
-The notebooks `01-analysis.ipynb`, `02-design.ipynb`, and `03-test.ipynb` document the attempted development of the custom observer. The custom observer was unsuccessful during obstacle-course testing. The three successful flights utilized the default observer.
+The notebooks `01-analysis.ipynb`, `02-design.ipynb`, and `03-test.ipynb` document the attempted prrocess of developing a custom observer. This custom observer was unsuccessful during testing. The three successful flights utilize the default observer.
 
 ## Flight Recordings
 
@@ -57,6 +56,6 @@ The uploaded flight recordings are available at:
 
 Open the notebooks in JupyterLab or VS Code using the AE483 Python environment. The notebooks require the project's `ae483` package and the Python libraries imported in their first cells. Keep the experimental data files at the paths specified in each notebook and run the cells in order.
 
-The sensor-verification notebooks load `Front.json`, `Back.json`, `Left.json`, `Right.json`, `Up.json`, and `Down.json`. The notebook `plots.ipynb` analyzes the recorded obstacle-course flight data. Open `Videos.ipynb` and run the playback cells to view the uploaded recordings. Internet access and permission to view the MediaSpace recordings are required.
+The sensor-verification notebooks load `Front.json`, `Back.json`, `Left.json`, `Right.json`, `Up.json`, and `Down.json`. The notebook `plots.ipynb` analyzes the recorded obstacle-course flight data. Open `Videos.ipynb` and run the playback cells to view the uploaded recordings.
 
-The custom-observer development notebooks reference `model.json` and earlier laboratory recordings. Those files are required to execute the corresponding cells and are separate from the final obstacle-course flight data. The flight scripts require a drone connection and issue flight commands when executed; a drone connection is not required to review the recorded data.
+The custom-observer development notebooks reference `model.json` and earlier laboratory recordings. Those files are required to execute the corresponding cells and are separate from the final obstacle-course flight data. 
